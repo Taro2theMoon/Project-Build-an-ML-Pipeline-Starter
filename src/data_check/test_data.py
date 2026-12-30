@@ -95,4 +95,4 @@ def test_price_range(data, min_price, max_price):
     """
     Tests if prices are within the min and max values
     """
-    assert data['price'].between(min_price, max_price)
+    assert data['price'].between(min_price, max_price).all()
